@@ -1,0 +1,16 @@
+type User {
+	id: String
+	name: String
+	email: String
+	age: Int
+	role: String
+	active: Boolean
+	city: String
+}
+
+type Query {
+	hello: String
+	user(id: String): User
+	users(page: Int = 0, size: Int = 10): [User]!
+}
+
